@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="404" viewBox="0 0 1000 818">
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <rect x="40" y="211" width="425" height="84"/>
+    <rect x="538" y="211" width="423" height="84"/>
+    <rect x="538" y="368" width="423" height="85"/>
+    <rect x="538" y="525" width="423" height="85"/>
+    <rect x="538" y="683" width="423" height="84"/>
+    <line x1="465" y1="254" x2="528" y2="254"/><path transform="translate(528 254) rotate(0) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="750" y1="295" x2="750" y2="358"/><path transform="translate(750 358) rotate(90) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="750" y1="453" x2="750" y2="515"/><path transform="translate(750 515) rotate(90) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="750" y1="610" x2="750" y2="673"/><path transform="translate(750 673) rotate(90) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <g stroke-dasharray="9 6">
+      <path d="M748 211C690 160 560 95 480 100C400 105 330 160 262 205"/><path transform="translate(262 205) rotate(146.5) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+      <path d="M538 567C380 570 250 575 240 480C230 400 248 350 252 303"/><path transform="translate(252 303) rotate(-85.14) scale(1.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    </g>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#000000" text-anchor="middle">
+    <text x="252" y="260">AFViewController</text>
+    <text x="750" y="260">UITableView</text>
+    <text x="750" y="417">AFTableViewCell</text>
+    <text x="750" y="574">AFIndexedCollectionView</text>
+    <text x="750" y="732">UICollectionView Cell</text>
+    <text x="490" y="44">delegate</text>
+    <text x="490" y="68">dataSource</text>
+    <text x="212" y="592">delegate</text>
+    <text x="212" y="620">dataSource</text>
+  </g>
+</svg>

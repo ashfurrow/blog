@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="170" viewBox="0 0 234 170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <g fill="#000000">
+    <text x="9.7" y="27.6" font-size="17" textLength="180" lengthAdjust="spacingAndGlyphs">[object performAction];</text>
+    <text x="28.7" y="97.4" font-size="11.5" textLength="32.4" lengthAdjust="spacingAndGlyphs">object</text>
+    <text x="83.6" y="97.4" font-size="11.5" textLength="140.4" lengthAdjust="spacingAndGlyphs">method name being called</text>
+    <text x="9.2" y="156.3" font-size="17" textLength="182.2" lengthAdjust="spacingAndGlyphs">object.performAction();</text>
+  </g>
+  <g stroke="#000000" stroke-width="1" fill="#000000">
+    <path d="M44.3 77.2 L39.6 53.6" fill="none"/>
+    <path d="M37.6 43.8 L43.3 52.9 L35.8 54.3 Z" stroke="none"/>
+    <path d="M157.4 77.4 L139.8 51.4" fill="none"/>
+    <path d="M134.2 43.1 L143 49.3 L136.7 53.5 Z" stroke="none"/>
+    <path d="M45.5 107.5 L41.5 130.5" fill="none"/>
+    <path d="M39.8 140.4 L37.7 129.9 L45.2 131.2 Z" stroke="none"/>
+    <path d="M162.5 106.5 L137.4 131.9" fill="none"/>
+    <path d="M130.4 139.1 L134.7 129.3 L140.1 134.6 Z" stroke="none"/>
+  </g>
+</svg>

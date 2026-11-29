@@ -47,7 +47,7 @@ I could criticize XAML or the concept defining so much of your app logic in XML,
 
 Writing interface code means a lot of back-and-forth between the XAML file and the codebehind; it feels like a compromise just so they could define the UI in XML. It feels very unnatural and cumbersome to me. However, an experienced .Net developer might feel right at home. To me, defining an animation in a series of Obj-C blocks is far easier than defining them in XML.
 
-![](F03A6746F8404EADA8C287DA1D2C5C70.png)
+![](F03A6746F8404EADA8C287DA1D2C5C70.svg)
 
 Designing an app is going to be really tricky. Designers could have access to the project in order to directly implement their designs in CSS (a good thing), but it's so tightly coupled to the codebehind that I think developers and designers might get in each others' ways.
 

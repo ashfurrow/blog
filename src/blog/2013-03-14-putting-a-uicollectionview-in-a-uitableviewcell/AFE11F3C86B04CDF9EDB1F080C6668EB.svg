@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="452" viewBox="0 0 1000 1322">
+  <rect x="34" y="168" width="933" height="1123" fill="#49d000"/>
+  <g stroke="#000000" stroke-width="2">
+  <line x1="34" y1="168" x2="967" y2="168"/>
+  <line x1="34" y1="382" x2="967" y2="382"/>
+  <line x1="34" y1="566" x2="967" y2="566"/>
+  <line x1="34" y1="745" x2="967" y2="745"/>
+  <line x1="34" y1="929" x2="967" y2="929"/>
+  <line x1="34" y1="1107" x2="967" y2="1107"/>
+  <line x1="34" y1="1291" x2="967" y2="1291"/>
+  <line x1="34" y1="168" x2="34" y2="1291"/>
+  <line x1="967" y1="168" x2="967" y2="1291"/>
+  </g>
+  <g>
+  <rect x="87" y="224" width="830" height="137" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="248" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="87" y="405" width="830" height="138" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="429" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="87" y="586" width="830" height="138" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="610" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="87" y="768" width="830" height="138" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="791" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="87" y="949" width="830" height="138" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="972" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="87" y="1130" width="830" height="138" fill="#ffb400" stroke="#000000" stroke-width="2"/>
+  <rect x="113" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="250" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="387" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="525" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="662" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  <rect x="799" y="1153" width="106" height="93" fill="#99f8ff" stroke="#000000" stroke-width="3"/>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="37" fill="#000000" letter-spacing="-0.4">
+    <text x="34" y="58">UITableViewCell</text>
+    <text x="332" y="58">UICollectionView</text>
+    <text x="640" y="58">UICollectionViewCell</text>
+  </g>
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <line x1="170" y1="67" x2="208" y2="140" stroke="#4fce26"/>
+    <line x1="467" y1="67" x2="485" y2="190" stroke="#ffb400"/>
+    <line x1="797" y1="67" x2="745" y2="215" stroke="#4cc9e6"/>
+  </g>
+  <polygon points="219,162 192,136 215,126" fill="#4fce26" transform="translate(0,0)"/>
+  <polygon points="490,218 474,182 497,182" fill="#ffb400"/>
+  <polygon points="732,241 735,205 757,212" fill="#4cc9e6"/>
+</svg>

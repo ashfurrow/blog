@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="1028" viewBox="0 0 1074 1028">
+  <g transform="scale(1.074)" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20">
+    <!-- ActorPath boundary -->
+    <g fill="none" stroke="#bbbbb5" stroke-width="6.5">
+      <!-- dashed boundary, with gaps behind the ActorSelection text and the right square -->
+      <path stroke-dasharray="6.7 6.7" d="M817 546.5V868.5Q817 908.5 777 908.5H43Q3 908.5 3 868.5V116.5Q3 76.5 43 76.5H777Q817 76.5 817 116.5V327"/>
+      <path d="M817 484V491"/>
+    </g>
+    <text x="22" y="58" fill="#000000" font-weight="bold">ActorPath</text>
+
+    <!-- boxes (grey in the original, kept as literal colour) -->
+    <g fill="none" stroke="#bbbbb5" stroke-width="9">
+      <rect x="190" y="109" width="166" height="77" rx="22"/>
+      <path d="M606 546V688Q606 718 576 718H100Q70 718 70 688V368Q70 338 100 338H576Q606 338 606 368V496"/>
+    </g>
+
+    <!-- lines and arrows (heads are explicit filled paths; markers would lose the theme colour) -->
+    <g fill="none" stroke="#000000" stroke-width="2">
+      <path d="M273 193L273 471.4"/>
+      <path d="M273 619V860Q273 878 253 878H55Q35 878 35 858V170Q35 150 55 150L176.4 150"/>
+      <path d="M212 514C150 474 104 492 104 552C104 630 164.5 601.8 200.8 584.8"/>
+      <path d="M459.3 485.7C443 428 353.7 450.2 326.7 486.2"/>
+      <path d="M313.5 608C340 662 412.4 651.5 441.7 613.5"/>
+      <path d="M797.5 513C765 488 676.5 493.5 634.5 509.7"/>
+      <path d="M626.6 531.4C665 558 746.4 553.9 787.7 535.9"/>
+    </g>
+    <g fill="#000000">
+      <path d="M273 480.5L267.5 467.5L273 471.4L278.5 467.5z"/>
+      <path d="M185.5 150L172.5 155.5L176.4 150L172.5 144.5z"/>
+      <path d="M209 581L199.5 591.5L200.8 584.8L194.9 581.5z"/>
+      <path d="M321.2 493.5L324.6 479.8L326.7 486.2L333.4 486.4z"/>
+      <path d="M447.3 606.3L443.7 620L441.7 613.5L435 613.2z"/>
+      <path d="M626 513L636.1 503.2L634.5 509.7L640.1 513.4z"/>
+      <path d="M796 532.3L786.3 542.5L787.7 535.9L781.9 532.4z"/>
+    </g>
+
+    <!-- actors -->
+    <g fill="none" stroke="#000000" stroke-width="5.5">
+      <circle cx="273" cy="550" r="66"/>
+      <circle cx="488" cy="550" r="66"/>
+    </g>
+    <!-- Actor Selection squares -->
+    <g fill="none" stroke="#000000" stroke-width="7" stroke-opacity="0.75">
+      <rect x="581" y="500" width="42" height="42"/>
+      <rect x="799" y="500" width="42" height="42"/>
+    </g>
+
+    <g fill="#000000" text-anchor="middle" font-weight="bold">
+      <text x="273" y="154" font-weight="bold" text-anchor="middle">Empty path</text>
+      <text x="273" y="543">Actor</text><text x="273" y="571">Instance</text>
+      <text x="488" y="543">New</text><text x="488" y="571">Instance</text>
+    </g>
+
+    <g fill="#000000" font-size="20" font-weight="bold">
+      <text x="287" y="219" font-weight="bold">actorOf(...)</text>
+      <text x="82" y="325" font-weight="bold">Actor incarnation</text>
+      <text x="112" y="486" font-weight="bold">Resume</text>
+      <text x="347" y="622" font-weight="bold">Restart</text>
+      <text x="630" y="484" font-weight="bold" font-size="19">Identify</text>
+      <text x="654" y="533" font-weight="bold" font-size="19">ActorIdentity</text>
+      <text x="749" y="357" font-weight="bold">ActorSelection</text>
+      <text x="625" y="589" font-weight="bold">ActorRef</text>
+      <text x="287" y="751">Stop <tspan font-style="italic" font-weight="normal">or</tspan></text>
+      <text x="287" y="778">context.stop() <tspan font-style="italic" font-weight="normal">or</tspan></text>
+      <text x="287" y="803" font-weight="bold">PoisonPill</text>
+    </g>
+
+    <g fill="#000000" font-size="16" font-style="italic" font-weight="600">
+      <text x="287" y="243">● path is reserved</text>
+      <text x="287" y="265">● random UID is assigned to incarnation</text>
+      <text x="287" y="286">● actor instance is created</text>
+      <text x="287" y="308">● preStart() is called on instance</text>
+      <text x="86" y="370">● Belongs to a path</text>
+      <text x="86" y="393">● Has a UID</text>
+      <text x="86" y="415">● Has a Mailbox</text>
+      <text x="322" y="398">● new instance replaces old</text>
+      <text x="322" y="421">● postRestart()</text>
+      <text x="322" y="443">called on new instance</text>
+      <text x="334" y="664">● preRestart()</text>
+      <text x="334" y="687">called on old instance</text>
+      <text x="749" y="380">● Represents a path (or multiple</text>
+      <text x="763" y="403">with wildcards)</text>
+      <text x="749" y="425">● Allows resolving the underlying</text>
+      <text x="749" y="447">ActorRef by sending an Identify</text>
+      <text x="749" y="470">message</text>
+      <text x="625" y="612">● Represents the</text>
+      <text x="639" y="633">incarnation</text>
+      <text x="625" y="655">● Hides the instance</text>
+      <text x="625" y="676">● Has a path</text>
+      <text x="625" y="698">● Has a UID</text>
+      <text x="287" y="833">● postStop() is called on instance</text>
+      <text x="287" y="855">● Terminated is sent to watchers</text>
+      <text x="287" y="878">● path is allowed to be used again</text>
+    </g>
+  </g>
+</svg>

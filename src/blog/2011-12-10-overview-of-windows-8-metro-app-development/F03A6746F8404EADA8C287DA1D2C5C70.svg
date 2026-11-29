@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="458" viewBox="0 0 1000 1071">
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <path d="M49 40H425V138C350 118 330 160 237 158C150 156 100 130 49 150z"/>
+    <path d="M535 40H927V138C850 118 830 160 737 158C650 156 600 130 535 150z"/>
+    <rect x="142" y="211" width="189" height="82"/>
+    <rect x="132" y="359" width="209" height="83" rx="40"/>
+    <rect x="626" y="359" width="209" height="83"/>
+    <rect x="609" y="527" width="243" height="84"/>
+    <rect x="142" y="527" width="189" height="82"/>
+    <path d="M730 697L852 753L730 810L609 753z"/>
+    <rect x="626" y="932" width="209" height="83" rx="40"/>
+    <line x1="341" y1="401" x2="622" y2="401"/><path transform="translate(622 401) rotate(0) scale(1.8) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="730" y1="442" x2="730" y2="523"/><path transform="translate(730 523) rotate(90) scale(1.8) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="609" y1="569" x2="337" y2="569"/><path transform="translate(337 569) rotate(180) scale(1.8) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="730" y1="611" x2="730" y2="692"/><path transform="translate(730 692) rotate(90) scale(1.8) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="730" y1="810" x2="730" y2="928"/><path transform="translate(730 928) rotate(90) scale(1.8) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#000000" text-anchor="middle" font-size="22">
+    <text x="237" y="106" font-size="21">Interface.xaml</text>
+    <text x="731" y="106" font-size="21">Interface.xaml.cs</text>
+    <text x="236" y="247">Button</text><text x="236" y="275">Definition</text>
+    <text x="236" y="394">Button Press</text><text x="236" y="422">Event</text>
+    <text x="730" y="394">Button Press</text><text x="730" y="422">Event Handler</text>
+    <text x="730" y="562">Lookup Animation</text><text x="730" y="590">Definition in XAML</text>
+    <text x="236" y="562">Animation</text><text x="236" y="590">Definition</text>
+    <text x="732" y="747">Animation</text><text x="732" y="775">Found?</text>
+    <text x="730" y="967">Begin</text><text x="730" y="995">Animation</text>
+    <text x="767" y="880" font-size="27" text-anchor="start">Animation Found</text>
+  </g>
+</svg>

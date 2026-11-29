@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594" height="199" viewBox="0 0 1200 402" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="35" y1="0" x2="1168" y2="0"><stop offset="0" stop-color="#ef3b36"/><stop offset="1" stop-color="#6a98f0"/></linearGradient></defs>
+  <path d="M35 289L222 207V247H982V207L1168 289L982 371V330H222V371Z" fill="url(#g)" stroke="#000000" stroke-width="2.5" stroke-linejoin="miter"/>
+  <g fill="#000000" font-size="35">
+    <text x="35" y="102">• Tightly-coupled</text><text x="35" y="144">• Co-dependent</text>
+    <text x="825" y="58">• Too loosely coupled</text><text x="825" y="102">• Difficult to integrate</text><text x="825" y="144">into existing project</text>
+  </g>
+</svg>

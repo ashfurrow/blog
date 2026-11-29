@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="667" height="562" viewBox="0 0 667 562">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="9" x2="0" y2="299" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#163047"/><stop offset="0.45" stop-color="#5f7a97"/><stop offset="0.7" stop-color="#657f9c"/><stop offset="1" stop-color="#51739b"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="9" width="644" height="294" fill="#4e6f98"/>
+  <rect x="9" y="9" width="644" height="290" fill="url(#bg)"/>
+  <path d="M12.0 9V297M39.7 9V297M67.4 9V297M95.1 9V297M122.8 9V297M150.5 9V297M178.2 9V297M205.9 9V297M233.6 9V297M261.3 9V297M289.0 9V297M316.7 9V297M344.4 9V297M372.1 9V297M399.8 9V297M427.5 9V297M455.2 9V297M482.9 9V297M510.6 9V297M538.3 9V297M566.0 9V297M593.7 9V297M621.4 9V297M649.1 9V297M9 19.0H653M9 42.2H653M9 65.4H653M9 88.6H653M9 111.8H653M9 135.0H653M9 158.2H653M9 181.4H653M9 204.6H653M9 227.8H653M9 251.0H653M9 274.2H653" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" fill="none"/>
+  <polygon points="12,296 12,296 39.7,288 67.4,294 95.1,295 122.8,293 150.5,294 178.2,251 205.9,180 233.6,165 261.3,134 289,166 316.7,224 344.4,212 372.1,166 399.8,227 427.5,127 455.2,75 482.9,61 510.6,102 538.3,118 566,152 593.7,51 621.4,27 649.1,36 649.1,296" fill="#ffffff" fill-opacity="0.2"/>
+  <path d="M9 296.5H653" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3"/>
+  <polyline points="12,296 39.7,288 67.4,294 95.1,295 122.8,293 150.5,294 178.2,251 205.9,180 233.6,165 261.3,134 289,166 316.7,224 344.4,212 372.1,166 399.8,227 427.5,127 455.2,75 482.9,61 510.6,102 538.3,118 566,152 593.7,51 621.4,27 649.1,36" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#000000" text-anchor="end">
+    <text x="22" y="315" transform="rotate(-90 22 315)">Developer License Purchased</text>
+    <text x="37" y="315" transform="rotate(-90 37 315)">Released CoffeeTimer</text>
+    <text x="149" y="315" transform="rotate(-90 149 315)">Attended WWDC 2010</text>
+    <text x="164" y="315" transform="rotate(-90 164 315)">Released Metric Mate</text>
+    <text x="209" y="315" transform="rotate(-90 209 315)">Released the Solar System Simulation</text>
+    <text x="228" y="315" transform="rotate(-90 228 315)">app, initially for free</text>
+    <text x="300" y="315" transform="rotate(-90 300 315)">Solar System Simulation</text>
+    <text x="319" y="315" transform="rotate(-90 319 315)">becomes a paid app</text>
+    <text x="343" y="315" transform="rotate(-90 343 315)">Christmas 2010</text>
+    <text x="407" y="315" transform="rotate(-90 407 315)">Graduated</text>
+    <text x="424" y="315" transform="rotate(-90 424 315)">Started to more seriously contribute</text>
+    <text x="441" y="315" transform="rotate(-90 441 315)">to Stack Overflow and Git Hub</text>
+    <text x="457" y="315" transform="rotate(-90 457 315)">Moved to Toronto</text>
+    <text x="474" y="315" transform="rotate(-90 474 315)">Changed domain name</text>
+    <text x="554" y="315" transform="rotate(-90 554 315)">Started seriously blogging</text>
+    <text x="573" y="315" transform="rotate(-90 573 315)">about iOS development</text>
+    <text x="608" y="315" transform="rotate(-90 608 315)">500px iPad app released</text>
+    <text x="624" y="315" transform="rotate(-90 624 315)">Released storygram</text>
+    <text x="654" y="315" transform="rotate(-90 654 315)">Christmas 2011</text>
+  </g>
+</svg>
