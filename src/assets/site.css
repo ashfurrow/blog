@@ -909,6 +909,7 @@ footer .attribution {
 /* Homepage Sections */
 .section-title {
   margin-bottom: 1rem;
+  color: light-dark(var(--text), var(--on-image));
 }
 
 /* Homepage Featured Posts */
