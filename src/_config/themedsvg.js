@@ -17,10 +17,14 @@ const svgName = (src) => decodeURIComponent(src ?? "").match(/([^/]+\.svg)(?:[&?
 const escapeAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;")
 
 /** The SVG with its ink as currentColor and its drawing wrapped in <g id="root">. */
+// A <use>d element inherits from the <use>, not from the <svg> it was drawn in, so any font-* set on the root <svg>
+// would be lost (the labels would fall back to the blog's body font). Carry them over to the group.
+const rootFont = (svg) => (svg.match(/<svg[^>]*>/)?.[0].match(/\sfont-[a-z-]+="[^"]*"/g) ?? []).join("")
+
 const themed = (svg) =>
   svg
     .replace(INK, "currentColor")
-    .replace(/(<svg[^>]*>)/, '$1<g id="root">')
+    .replace(/(<svg[^>]*>)/, `$1<g id="root"${rootFont(svg)}>`)
     .replace(/<\/svg>\s*$/, "</g></svg>")
 
 /**
