@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="184" viewBox="0 0 1000 368">
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <rect x="322" y="34" width="360" height="72" rx="20"/>
+    <rect x="42" y="248" width="360" height="72" rx="20"/>
+    <rect x="602" y="248" width="360" height="72" rx="20"/>
+  </g>
+  <g fill="none" stroke="#000000" stroke-width="4">
+    <line x1="270" y1="245" x2="440" y2="112"/><path transform="translate(440 112) rotate(-38.04) scale(2.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="730" y1="245" x2="560" y2="112"/><path transform="translate(560 112) rotate(-141.96) scale(2.2) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" fill="#000000" text-anchor="middle">
+    <text x="502" y="78">Protocol</text>
+    <text x="222" y="292">Model&lt;Protocol&gt;</text>
+    <text x="782" y="292">TestModel&lt;Protocol&gt;</text>
+  </g>
+</svg>

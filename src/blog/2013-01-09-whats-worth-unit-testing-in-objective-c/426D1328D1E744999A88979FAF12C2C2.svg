@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="277" viewBox="0 0 1200 803" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="60" y="288" width="290" height="447" fill="#d2711e"/>
+  <g fill="none" stroke="#000000" stroke-width="2.5">
+    <rect x="450" y="47" width="237" height="103"/>
+    <rect x="908" y="320" width="236" height="102"/>
+    <g>
+      <path d="M165 320C185 170 280 110 445 88"/><path transform="translate(445 88) rotate(-7.59) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <path d="M450 120C410 210 340 285 248 318"/><path transform="translate(248 318) rotate(160.27) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <path d="M687 118C760 200 850 270 982 318"/><path transform="translate(982 318) rotate(19.98) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <path d="M1063 320C1050 200 950 125 690 87"/><path transform="translate(690 87) rotate(-171.68) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+    </g>
+  </g>
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5">
+    <rect x="85" y="320" width="236" height="102"/>
+    <rect x="85" y="592" width="236" height="102"/>
+  </g>
+  <g fill="none" stroke="#1a1a1a" stroke-width="3" stroke-dasharray="9 7">
+    <line x1="163" y1="426" x2="163" y2="588"/><path transform="translate(163 588) rotate(90) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#1a1a1a"/>
+    <line x1="241" y1="590" x2="241" y2="426"/><path transform="translate(241 426) rotate(-90) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#1a1a1a"/>
+  </g>
+  <g fill="#000000" font-size="27" text-anchor="middle">
+    <text x="568" y="108" font-size="26">Controller</text>
+    <text x="1025" y="381" font-size="26">View</text>
+    <g fill="#222222" font-size="26"><text x="203" y="381">Model</text><text x="201" y="637">Network</text><text x="201" y="670">Access</text></g>
+  </g>
+  <g fill="#000000" font-size="38">
+    <text x="108" y="138">KVO</text>
+    <text x="384" y="265">Owns</text>
+    <text x="682" y="265">Owns</text>
+    <text x="930" y="110" font-size="36">User Interaction</text>
+  </g>
+</svg>

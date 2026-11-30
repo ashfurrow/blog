@@ -24,7 +24,7 @@ There are two basic approaches here. You can store the information needed for th
 
 So our view controller is going to act as a datasource and delegate for both the table view, and _every_ collection view.
 
-![Code structure](diagram.png#narrow)
+![Code structure](diagram.svg#narrow)
 
 Often, a collection view's data source is its view controller. The problem is that we only have _one_ view controller but _many_ collection views. We need some way to distinguish between a collection view on the first row, and one on the second row, and third, and fourth...
 

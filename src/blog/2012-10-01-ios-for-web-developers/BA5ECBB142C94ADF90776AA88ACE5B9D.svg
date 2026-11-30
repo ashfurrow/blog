@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="226" viewBox="0 0 1200 556" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <g fill="none" stroke="#000000" stroke-width="2">
+    <rect x="402" y="28" width="330" height="88"/>
+    <rect x="265" y="195" width="260" height="89"/>
+    <rect x="638" y="178" width="369" height="88"/>
+    <rect x="28" y="382" width="261" height="89"/>
+    <rect x="344" y="392" width="516" height="138"/>
+    <rect x="913" y="326" width="262" height="88"/>
+    <g>
+      <line x1="520" y1="118" x2="447" y2="189"/><path transform="translate(447 189) rotate(135.8) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <line x1="645" y1="118" x2="742" y2="176"/><path transform="translate(742 176) rotate(30.88) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <line x1="337" y1="286" x2="222" y2="378"/><path transform="translate(222 378) rotate(141.34) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <line x1="437" y1="286" x2="532" y2="389"/><path transform="translate(532 389) rotate(47.31) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+      <line x1="893" y1="268" x2="973" y2="323"/><path transform="translate(973 323) rotate(34.51) scale(3) translate(-10 -5)" stroke="none" d="M0 0L10 5L0 10L3 5Z" fill="#000000"/>
+    </g>
+  </g>
+  <g fill="#000000" font-size="27">
+    <g font-weight="bold" text-anchor="middle">
+      <text x="567" y="81">UIViewController</text>
+      <text x="395" y="248">UIView</text>
+      <text x="820" y="213">UINavigationItem</text>
+      <text x="158" y="415">UILabel</text>
+      <text x="601" y="433">UIButton</text>
+      <text x="1044" y="378">UINavigationBar</text>
+    </g>
+    <text x="648" y="248">• title = "Title"</text>
+    <text x="40" y="450">• text = "Label"</text>
+    <text x="356" y="466">• text = "Button"</text>
+    <text x="356" y="502">• style = UIButtonTypeRoundedRect</text>
+  </g>
+</svg>

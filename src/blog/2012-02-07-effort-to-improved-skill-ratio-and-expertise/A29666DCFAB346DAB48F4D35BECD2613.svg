@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="831" height="1104" viewBox="0 0 831 1104">
+  <g transform="scale(0.831)">
+    <!-- axes -->
+    <g stroke="#000000" stroke-width="1.5" fill="none"><path d="M72 153L79 897H963"/></g>
+    <g fill="#000000"><circle cx="72" cy="153" r="6"/><circle cx="79" cy="897" r="6"/><circle cx="963" cy="897" r="6"/></g>
+    <!-- arrows -->
+    <g fill="#000000" fill-opacity="0.15" stroke="#000000" stroke-width="1.5" stroke-linejoin="miter">
+      <path d="M144 912V756H131L144 728L157 756H150V912Z"/>
+      <path d="M231 908V700H218L231 672L244 700H237V908Z"/>
+      <path d="M464 912V383H451L464 355L477 383H470V912Z"/>
+      <path d="M545 912V325H532L545 297L558 325H551V912Z"/>
+      <path d="M627 912V302H614L627 274L640 302H633V912Z"/>
+    </g>
+    <!-- curve: hollow points, line stops at each ring -->
+    <path d="M150.8 684.4L215.2 646.6M228.9 635.2L297.1 556.8M306.9 541.9L378.1 396.1M388.8 382.1L455.2 324.9M469.7 314.4L533.3 276.6M549.6 269.5L612.4 251.5M629.6 246.5L692.4 228.5M709.9 224.6L771.1 215.4M788.9 212.8L851.1 204.2" stroke="#4a7eae" stroke-width="6" fill="none" stroke-linecap="butt"/>
+    <g fill="none" stroke="#4a7eae" stroke-width="6">
+      <circle cx="143" cy="689" r="9"/><circle cx="223" cy="642" r="9"/><circle cx="303" cy="550" r="9"/><circle cx="382" cy="388" r="9"/><circle cx="462" cy="319" r="9"/><circle cx="541" cy="272" r="9"/><circle cx="621" cy="249" r="9"/><circle cx="701" cy="226" r="9"/><circle cx="780" cy="214" r="9"/><circle cx="860" cy="203" r="9"/>
+    </g>
+    <!-- labels -->
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#000000">
+      <text x="37" y="508" text-anchor="middle" transform="rotate(-90 37 508)">Competence in Skill</text>
+      <text x="714" y="950">Time Spent Developing Skill</text>
+      <g text-anchor="end">
+        <text x="151" y="928" transform="rotate(-90 151 928)">Start Something</text>
+        <text x="238" y="928" transform="rotate(-90 238 928)">Get really interested in it</text>
+        <text x="471" y="928" transform="rotate(-90 471 928)">Novelty wears off</text>
+        <text x="552" y="928" transform="rotate(-90 552 928)">Effort-to-improved-skill ratio goes down</text>
+        <text x="634" y="928" transform="rotate(-90 634 928)">I get disinterested and quit</text>
+      </g>
+    </g>
+  </g>
+</svg>

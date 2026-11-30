@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="742" viewBox="0 0 1000 994">
+  <g fill="none" stroke="#000000" stroke-width="2.5">
+    <rect x="58" y="288" width="388" height="75"/>
+    <rect x="558" y="288" width="388" height="75"/>
+    <rect x="558" y="476" width="388" height="77"/>
+    <rect x="558" y="666" width="388" height="77"/>
+    <rect x="558" y="855" width="388" height="77"/>
+    <line x1="446" y1="325" x2="552" y2="325"/><path transform="translate(552 325) rotate(0) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="752" y1="363" x2="752" y2="470"/><path transform="translate(752 470) rotate(90) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="752" y1="553" x2="752" y2="660"/><path transform="translate(752 660) rotate(90) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <line x1="752" y1="743" x2="752" y2="849"/><path transform="translate(752 849) rotate(90) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    <g stroke-dasharray="20 12">
+      <path d="M697 285C640 190 560 120 485 122C400 124 320 190 258 282"/><path transform="translate(258 282) rotate(123.98) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+      <path d="M556 700C440 705 330 722 285 715C230 700 255 550 255 450C255 410 255 390 256 368"/><path transform="translate(256 368) rotate(-87.4) scale(1.4) translate(-9 -5)" stroke="none" d="M0 0L10 5L0 10z" fill="#000000"/>
+    </g>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="31" fill="#000000" text-anchor="middle">
+    <text x="252" y="336">View Controller</text>
+    <text x="752" y="336">Table View</text>
+    <text x="752" y="525">Table View Cell</text>
+    <text x="752" y="714">Collection View</text>
+    <text x="752" y="903">Collection View Cell</text>
+    <text x="475" y="55">Table View</text>
+    <text x="475" y="93">Data source &amp; delegate</text>
+    <text x="232" y="760">Collection View</text>
+    <text x="232" y="800">Data source &amp; delegate</text>
+  </g>
+</svg>

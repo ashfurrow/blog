@@ -21,7 +21,7 @@ The elements themselves can either be laid out in static HTML, or generated comp
 
 Now let's take a look at a simple iOS app example.
 
-![](614DEB35A7A54927BFD128009FAC44E5.png)
+![](614DEB35A7A54927BFD128009FAC44E5.svg)
 
 There isn't a lot going on here, visually, but there _is_ a lot going on behind the scenes. I've labeled the elements with their _class name_ (what kind of element they are).
 
@@ -29,7 +29,7 @@ Certain aspects of the interface, like the status bar, don't belong to _our_ vie
 
 A simplified diagram of what is going on in the above view is laid out below.
 
-![](BA5ECBB142C94ADF90776AA88ACE5B9D.png)
+![](BA5ECBB142C94ADF90776AA88ACE5B9D.svg)
 
 The basics are similar - there is a tree hierarchy, like the HTML DOM. Elements are visisble on the screen, and they have attributes that define how they appear and how they behave.
 

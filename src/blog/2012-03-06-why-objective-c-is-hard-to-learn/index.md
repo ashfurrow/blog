@@ -17,15 +17,15 @@ Even other "weird" languages like Python or Ruby are accessible because they at 
 
 This is usually how introducing someone to Objective-C goes: I compare it with another OOP language.
 
-![](BB35154DBF0E4757B298980DBC675C94.png)
+![](BB35154DBF0E4757B298980DBC675C94.svg)
 
 No problem so far. Maybe they've seen lisp at some point, but they're usually OK with this.
 
-![](4C3E311ADD48447C8661256E7631D93B.png)
+![](4C3E311ADD48447C8661256E7631D93B.svg)
 
 OK they're freaking out a little and asking a lot of questions. But then things take a turn for the worse.
 
-![](1B1BE506A95641B8BE9A8076CBCBF42A.png)
+![](1B1BE506A95641B8BE9A8076CBCBF42A.svg)
 
 At this point, people usually start breathing into a paper bag and trying not to pass out.
 

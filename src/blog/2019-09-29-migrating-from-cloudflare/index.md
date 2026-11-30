@@ -34,7 +34,7 @@ Migrating to a new CDN provider turned out to be the easier part of this. Cloudf
 
 Here's what the infrastructure looked like before adding BunnyCDN. It includes a lot of detail around DNS lookups that will become relevant in the next section.
 
-![Diagram explaining infrastructure with DNS lookups](pre-migration-diagram.png#wide)
+![Diagram explaining infrastructure with DNS lookups](pre-migration-diagram.svg#wide)
 
 I could have changed the `static` subdomain to point to BunnyCDN, but that's risky. If something went wrong, I would have to wait for DNS propagation to fix it. I'd prefer to be able to rollback any changes quickly.
 
@@ -70,7 +70,7 @@ My choices here were either to use a different nameserver (maybe [FreeDNS](https
 
 Here is roughly what happens when a user requests an upload (after introducing BunnyCDN into the infrastructure). First there's a DNS lookup that takes up steps 1, 2, and 3; then, there is the asset download itself in steps 4 and 5.
 
-![Diagram explaining infrastructure with DNS lookups](post-cdn-migration-diagram.png#wide)
+![Diagram explaining infrastructure with DNS lookups](post-cdn-migration-diagram.svg#wide)
 
 Originally, I made this diagram to clarify at each step what gets cached and what doesn't, but it turns out that... it all gets cached. All of it. Every solid line in this diagram, and even one of the dashed lines, represents a cache.
 
@@ -84,7 +84,7 @@ My solution was to be ready to set the DNS records quickly.
 
 Unfortunately, I wasn't quick enough.
 
-![Diagram explaining infrastructure with DNS lookups](post-dns-migration-diagram.png#wide)
+![Diagram explaining infrastructure with DNS lookups](post-dns-migration-diagram.svg#wide)
 
 I used [an online `dig` tool](https://www.digwebinterface.com/) to track the nameserver and DNS record propagations, and watched in mild horror as incomplete records spread through the internet. I entered the A and AAAA records (the ones used by browsers) first, and they propagated really quickly. The problem was with the MX records, used for email. Without the MX records, I started seeing the follow error in my Maingun logs:
 

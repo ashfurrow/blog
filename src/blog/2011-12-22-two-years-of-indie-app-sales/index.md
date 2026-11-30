@@ -5,7 +5,7 @@ date: 2011-12-22
 
 It's been two years since I decided to start developing iOS apps and wrote Coffee Timer, the app I was sure would sweep the App Store (it didn't). At the time, I couldn't afford a new Intel Mac, so all my development was done on my then fiancées MacBook and my first generation iPod Touch. Here is a graph representing sales of paid apps over the past two years.
 
-![](09C84F06D05A44369AAC62C990F45E0C.png)
+![](09C84F06D05A44369AAC62C990F45E0C.svg)
 
 The graph represents total unit sales for those months, not total revenue. Additionally, I'm not actually releasing the actual numbers, so it's sort of a qualitative graph.
 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="457" viewBox="0 0 1200 922" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <g fill="#d9d9d9" stroke="#000000" stroke-opacity="0.35" stroke-width="2">
+<rect x="168" y="1" width="55" height="176"/>
+<rect x="237" y="1" width="55" height="176"/>
+<rect x="303" y="1" width="108" height="176"/>
+<rect x="424" y="1" width="55" height="176"/>
+<rect x="491" y="1" width="142" height="176"/>
+<rect x="646" y="1" width="553" height="176"/>
+<rect x="168" y="207" width="55" height="175"/>
+<rect x="237" y="207" width="55" height="175"/>
+<rect x="303" y="207" width="55" height="175"/>
+<rect x="372" y="207" width="142" height="175"/>
+<rect x="525" y="207" width="120" height="175"/>
+<rect x="168" y="538" width="551" height="176"/>
+<rect x="733" y="538" width="55" height="176"/>
+<rect x="801" y="538" width="56" height="176"/>
+<rect x="870" y="538" width="55" height="176"/>
+<rect x="168" y="745" width="138" height="176"/>
+<rect x="323" y="745" width="138" height="176"/>
+<rect x="475" y="745" width="124" height="176"/>
+<rect x="614" y="745" width="105" height="176"/>
+<rect x="733" y="745" width="55" height="176"/>
+<rect x="801" y="745" width="56" height="176"/>
+<rect x="870" y="745" width="55" height="176"/>
+  </g>
+  <g fill="#000000" font-size="30">
+    <text x="0" y="97">Process 1</text><text x="0" y="309">Process 2</text>
+    <text x="0" y="633">Process 1</text><text x="0" y="845">Process 2</text>
+  </g>
+</svg>

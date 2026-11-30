@@ -32,6 +32,6 @@ It's very rare to get to join a company at 40 employees and help grow it to over
 
 My biggest contribution at Artsy has been to install a culture where every person feels empowered, entitled, and encouraged to take ownership _of_ that culture. To shape it, to grow it, to protect it. And in that sense, I'm not really leaving Artsy. I won't work there anymore, but my contributions will ripple forward through time as long as Artsy exists. I couldn't be more proud of this team. To Artsy and everyone there: I will miss you.
 
-![Artsy's logo but it has a heart and it reads "heart-sy"](./heartsy.png)
+![Artsy's logo but it has a heart and it reads "heart-sy"](./heartsy.svg)
 
 I start my new job in February. After seven years of working at Artsy – of associating and being associated with the company – I'm looking forward to some time where I'm just Ash. Not Ash, engineer at such-and-such company. Just Ash.
