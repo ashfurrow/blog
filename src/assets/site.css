@@ -176,27 +176,28 @@ h2, h3 {
 }
 /* List markers are drawn by hand (::marker can't take margins) so the gap is controlled.
    On phones the marker sits flush with the text column and the item text is indented past it; wider screens have a
-   margin, so the markers hang outside the text grid instead. */
-article.normal-width > :is(ul, ol) {
+   margin, so the markers hang outside the text grid instead.
+   Lists with a class (like the home page post list) bring their own styling, so they are left alone. */
+article.normal-width > :is(ul, ol):not([class]) {
   --marker-gap: 0.5rem;
   list-style: none;
   padding-left: calc(var(--marker-width) + var(--marker-gap));
 }
-article.normal-width > ul {
+article.normal-width > ul:not([class]) {
   --marker-width: 0.9rem;
 }
-article.normal-width > ol {
+article.normal-width > ol:not([class]) {
   --marker-width: 1.2rem;
 }
-article.normal-width > :is(ul, ol) > li {
+article.normal-width > :is(ul, ol):not([class]) > li {
   position: relative;
 }
-article.normal-width > :is(ul, ol) > li::before {
+article.normal-width > :is(ul, ol):not([class]) > li::before {
   position: absolute;
   right: calc(100% + var(--marker-gap));
 }
 /* The bullet is a drawn circle rather than a glyph, so it is centred on the first line without font-dependent nudging. */
-article.normal-width > ul > li::before {
+article.normal-width > ul:not([class]) > li::before {
   --bullet-size: 0.45rem;
   content: "";
   width: var(--bullet-size);
@@ -205,18 +206,18 @@ article.normal-width > ul > li::before {
   background: currentColor;
   top: calc(0.83rem - var(--bullet-size) / 2); /* Half the 1.66 body line height */
 }
-article.normal-width > ol > li::before {
+article.normal-width > ol:not([class]) > li::before {
   content: counter(list-item) ".";
   font-weight: var(--font-weight-bold);
 }
 @media (max-width: 600px) {
   /* Centre the bullet in its slot so it isn't jammed against the screen edge. */
-  article.normal-width > ul > li::before {
+  article.normal-width > ul:not([class]) > li::before {
     right: calc(100% + var(--marker-gap) + (var(--marker-width) - var(--bullet-size)) / 2);
   }
 }
 @media (min-width: 601px) {
-  article.normal-width > :is(ul, ol) {
+  article.normal-width > :is(ul, ol):not([class]) {
     --marker-gap: 0.75rem;
     padding-left: 0;
   }
