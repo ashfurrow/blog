@@ -19,19 +19,19 @@ I was encouraged to be "[unreasonable with agents](https://felixrieseberg.com/ho
 
 ## Doing New Things
 
-It's tempting to keep doing "the old task but with the new tool", and marvel at how fast we can do it. But these tools are _categorically_ different, so it makes that our day-to-day work using them would look very different too.
+It's tempting to keep doing "the old task but with the new tool", and marvel at how fast we can do it. But these tools are _categorically_ different, so it makes sense that our day-to-day work using them would look very different too.
 
-I doubled my output from January to the summer. Part of that is just ramping up at a new job, granted. But building continuing to build software the way I knew how, but faster with agents, just left me tired. I realized I was working harder instead of smarter.
+I doubled my output from January to the summer. Part of that is just ramping up at a new job, granted. But continuing to build software the way I knew how, but faster with agents, just left me tired. I realized I was working harder instead of smarter.
 
 So. I'm at work. We have an app architecture. I look into how it's organized. Fairly simple, not particularly modularized. How much time are we spending on compile times? Not much _yet_ but I want to get ahead of any problems. There is no perfect architecture; you have to use whatever evidence you have and your experience to make what you hope is the best decision. Here's what I did.
 
-First, I used agents to sift through the session logs of _other_ agents which had worked on the codebase, to find which code edits are made most often. Then I used agents to examine how the Swift compiler plans _those types_ of re-compiles. I benchmarked our current compile times and then had agents generate a 10x large app, expanded horizontally and vertically into the shape I expect it to grow. Then I re-ran the benchmarks.
+First, I used agents to sift through the session logs of _other_ agents which had worked on the codebase, to find which code edits are made most often. Then I used agents to examine how the Swift compiler plans _those types_ of re-compiles. I benchmarked our current compile times and then had agents generate a 10x larger app, expanded horizontally and vertically into the shape I expect it to grow. Then I re-ran the benchmarks.
 
-Okay so I confirmed this would become a problem. But what is the solution? We would need an answer decide quickly because changing things later will get harder as the app grows. Our codebase was growing quickly; the longer we wait, the more time it will take. It's a double-whammy: more code means there is more to migrate _and_ slower compiles will slow the migration down too.
+Okay so I confirmed this would become a problem. But what is the solution? We would need to decide quickly because changing things later will get harder as the app grows. Our codebase was growing quickly; the longer we wait, the more time it will take. It's a double-whammy: more code means there is more to migrate _and_ slower compiles will slow the migration down too.
 
 After brainstorming, I settled on two different possible approaches. I had agents run ahead with both, doing quick-and-dirty migrations of the current codebase in parallel worktrees. Then I benchmarked those compile times, re-generated 10x-larger codebases in each app structure, and then re-benchmarked. I had all the data I needed to leverage my experience to make the decision.
 
-So, if using agents like that sound useful, here are some other things I've found useful.
+So, if using agents like that sounds useful, here are some other things I've found useful.
 
 ## Useful Techniques
 
@@ -49,7 +49,7 @@ Small decision? Get the agents to recommend something. Read their recommendation
 
 ### Q&A Queue
 
-It's tempting to have a lot of different agent sessions open in parallel, but you will exhaust yourself bouncing between them. Instead, I suggest having a single conversation that you communicate with. Its job is communicating with you, and driving work with subagents. But sometimes, a subagent will need a question answered. Nothing breaks my workflow like having too many questions stack up in one conversation.`
+It's tempting to have a lot of different agent sessions open in parallel, but you will exhaust yourself bouncing between them. Instead, I suggest having a single conversation that you communicate with. Its job is communicating with you, and driving work with subagents. But sometimes, a subagent will need a question answered. Nothing breaks my workflow like having too many questions stack up in one conversation.
 
 So, I built a questions inbox. My agents add metadata to the ticket they're working on and my local setup ([herdr](https://herdr.dev)) notices and shows I have a question to answer. The agent lists some options with a recommendation (see earlier, about getting suggestions on decisions), and my answer goes on the ticket. The agent is waiting on me but that's okay, I have five others working. I'll get to the questions when I can.
 
@@ -57,7 +57,7 @@ The Q&A inbox has really helped me work more asynchronously with agents.
 
 ### Parallel Simulators
 
-First, you should know that iOS simulator have a lot of frameworks running that your app _probably_ doesn't need. Unless you're building a health app, your simulators don't need to be running the HealthKit service. Use [simslim](https://github.com/MobAI-App/simslim) to disabled unneeded simulators.
+First, you should know that iOS simulators have a lot of frameworks running that your app _probably_ doesn't need. Unless you're building a health app, your simulators don't need to be running the HealthKit service. Use [simslim](https://github.com/MobAI-App/simslim) to disable unneeded services.
 
 Second, now that you have RAM freed up from simslim, run multiple simulators at once. Like, run six. Why not? I have a "simulator pool" that agents will check out and return simulators to, by renaming them with `xcrun simctl`. Parallel subagents run simultaneous simulators at once to verify code correctness. At faster speeds, [verification is a bottleneck](https://claude.com/resources/articles/running-an-ai-native-engineering-org).
 
@@ -79,11 +79,11 @@ Maybe my spiciest suggestion yet. I have given my agents an iPhone 12 mini. It s
 
 {% endnarrow %}
 
-I've had agents write throwaway XCUITests to confirm a bug and verify its fix. I've had them write repeatable performance benchmarks by walking the app navigation, over and again, with repeatable timing. Physical devices get your a higher fidelity check than a simulator, especially for animations or performance tests.
+I've had agents write throwaway XCUITests to confirm a bug and verify its fix. I've had them write repeatable performance benchmarks by walking the app navigation, over and again, with repeatable timing. Physical devices get you a higher fidelity check than a simulator, especially for animations or performance tests.
 
-Other times, an agent will need me to verify something looks or feels right on device. Maybe it's a gesture or something; agents can simulate the gestures work, but my human taste will tell me if they're worth shipping. By the time I pick up the iPhone, agents have created a new staging user with appropriate test data, and have logged into that account for me.
+Other times, an agent will need me to verify something looks or feels right on device. Maybe it's a gesture or something; agents can simulate the gestures, but my human taste will tell me if they're worth shipping. By the time I pick up the iPhone, agents have created a new staging user with appropriate test data, and have logged into that account for me.
 
-In the past, I profiled applications myself with Xcode Instruments. I discovered that agents can do that and they can interpret the results with shocking canniness. The time I would have spent getting the perfect staging user set up with the perfect test data so I could compile my app with the right build settings onto a test device and the analyze the traces is now largely spent doing something else.
+In the past, I profiled applications myself with Xcode Instruments. I discovered that agents can do that and they can interpret the results with shocking canniness. The time I would have spent getting the perfect staging user set up with the perfect test data so I could compile my app with the right build settings onto a test device and then analyze the traces is now largely spent doing something else.
 
 ## Wrap up
 
