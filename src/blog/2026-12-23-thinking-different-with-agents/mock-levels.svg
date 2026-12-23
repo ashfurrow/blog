@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="342" viewBox="0 0 716 342" font-family="Futura, sans-serif">
+<text x="190" y="20" font-size="16" text-anchor="middle" fill="#000000">View Model</text>
+<text x="190" y="41" font-size="16" text-anchor="middle" fill="#000000">Unit Tests</text>
+<text x="307" y="20" font-size="16" text-anchor="middle" fill="#000000">CLI</text>
+<text x="307" y="41" font-size="16" text-anchor="middle" fill="#000000">Spec Tests</text>
+<text x="424" y="20" font-size="16" text-anchor="middle" fill="#000000">UI</text>
+<text x="424" y="41" font-size="16" text-anchor="middle" fill="#000000">Checks</text>
+<text x="541" y="20" font-size="16" text-anchor="middle" fill="#000000">Actual Device,</text>
+<text x="541" y="41" font-size="16" text-anchor="middle" fill="#000000">No API Yet</text>
+<text x="658" y="20" font-size="16" text-anchor="middle" fill="#000000">Actual</text>
+<text x="658" y="41" font-size="16" text-anchor="middle" fill="#000000">Device</text>
+<text x="4" y="87" font-size="17" text-anchor="start" fill="#000000">UI</text>
+<rect x="136" y="58" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="190" y="86" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="253" y="58" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="307" y="86" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="370" y="58" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="424" y="86" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="487" y="58" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="541" y="86" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="604" y="58" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="658" y="86" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<text x="4" y="145" font-size="17" text-anchor="start" fill="#000000">View Model</text>
+<rect x="136" y="116" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="190" y="144" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="253" y="116" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="307" y="144" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="370" y="116" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="424" y="144" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="487" y="116" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="541" y="144" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="604" y="116" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="658" y="144" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<text x="4" y="203" font-size="17" text-anchor="start" fill="#000000">API Layer</text>
+<rect x="136" y="174" width="108" height="46" rx="10" fill="#398CCC" stroke="#398CCC" stroke-width="2"/>
+<text x="190" y="202" font-size="15" text-anchor="middle" fill="#FFFFFF">Mock</text>
+<rect x="253" y="174" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="307" y="202" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="370" y="174" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="424" y="202" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<rect x="487" y="174" width="108" height="46" rx="10" fill="#398CCC" stroke="#398CCC" stroke-width="2"/>
+<text x="541" y="202" font-size="15" text-anchor="middle" fill="#FFFFFF">Mock</text>
+<rect x="604" y="174" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="658" y="202" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<text x="4" y="261" font-size="17" text-anchor="start" fill="#000000">HTTP</text>
+<rect x="136" y="232" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="190" y="260" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="253" y="232" width="108" height="46" rx="10" fill="#398CCC" stroke="#398CCC" stroke-width="2"/>
+<text x="307" y="260" font-size="15" text-anchor="middle" fill="#FFFFFF">Fixtures</text>
+<rect x="370" y="232" width="108" height="46" rx="10" fill="#398CCC" stroke="#398CCC" stroke-width="2"/>
+<text x="424" y="260" font-size="15" text-anchor="middle" fill="#FFFFFF">Mock</text>
+<rect x="487" y="232" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="541" y="260" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="604" y="232" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="658" y="260" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+<text x="4" y="319" font-size="17" text-anchor="start" fill="#000000">Staging Server</text>
+<rect x="136" y="290" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="190" y="318" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="253" y="290" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="307" y="318" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="370" y="290" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="424" y="318" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="487" y="290" width="108" height="46" rx="10" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="541" y="318" font-size="15" text-anchor="middle" fill="#000000" fill-opacity="0.55">Not Used</text>
+<rect x="604" y="290" width="108" height="46" rx="10" fill="#000000" fill-opacity="0.12" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+<text x="658" y="318" font-size="15" text-anchor="middle" fill="#000000">Real</text>
+</svg>

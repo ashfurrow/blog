@@ -1,6 +1,6 @@
 ---
 title: Thinking Different with Agents
-date: 2026-12-22
+date: 2026-12-23
 ---
 
 The collision between [my career move back to native iOS development](/blog/my-slow-return-to-a-swift-career/) and [the surge in the quality of agentic coding tools](/blog/agency/) means my career is in flux, to say the least. Maybe the most since I first started working full-time as a developer. I've had a goal in 2026 to lean into AI coding tools more, to become proficient at them. Software development is undergoing a paradigmatic shift. I want to keep building great software. So I'm experimenting with these tools, and my investigations are very encouraging.
