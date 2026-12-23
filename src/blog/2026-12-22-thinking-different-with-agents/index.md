@@ -13,7 +13,7 @@ I was using agents to work harder, caught by the trap of my experience: "I know 
 
 This post is a series of mini case studies in techniques or examples of using coding agents in a way that has increased my speed of product development by an order of magnitude. I'll cover some context along the way.
 
-## Experiment with the tools
+## Experiment With the Tools
 
 If you want to learn how to use agentic coding tools then you need to start experimenting with them, including integrating them with existing tools. Agents can already run shell scripts, so what can we tell those agents to run? Apple ships Xcode with an extensive amount of software development tools: compilers, profilers, debuggers, automation test frameworks, simulators, and more. Most of the functionality in these tools is accessible via the command line, which means that it is accessible to agents. If you understand the capabilities and limitations of these tools then you can push your agents to use them _to accomplish something_.
 
@@ -33,7 +33,7 @@ Fast forward to the fall. I'm at work. We have an app architecture. The code is 
 
 First, I used agents to sift through the session logs of _other_ agents which had worked on the codebase, to find which code edits were being made most often. Those are worth optimizing for. Then I used agents to examine how the Swift compiler plans _those types of compiles_. I benchmarked our current compile times and then had agents generate a 10x larger app, expanded horizontally and vertically into the shape I expected it to grow. Then I re-ran the benchmarks.
 
-I confirmed that compile times were going to become a problem, that we should do something now. But what? I needed to decide quickly because changing code organization will get harder as the app grows: the longer we wait, the more time it will take. It's the double-whammy of more code needing to be migrated _and_ slower compiles during the migration effort.
+I confirmed that compile times were going to become a problem, that we should do something now. But what? I needed to decide quickly because changing code organization would get harder as the app grew: the longer we waited, the more time it would take to do. This is the double-whammy of more code needing to be migrated _and_ slower compiles during the migration effort.
 
 After brainstorming, I settled on two different possible approaches. I had agents run ahead with both, doing quick-and-dirty migrations of the current codebase in parallel worktrees. I benchmarked those compile times, re-generated 10x-larger codebases in each architecture, then re-benchmarked one last time. I had all the data I needed to leverage my experience to make the decision.
 
@@ -47,7 +47,7 @@ The goal is to push the soft limitations of coding agents in order to find the h
 
 At the rapid pace of agentic development, decision-making is the bottleneck. I find myself making big decisions that used to take days of consideration, or even a committee, all on my own. And not infrequently. It becomes exhausting after a while. Coding with agents means that you have more decisions to make, so you should use agents to help you make those decisions.
 
-If it sounds like I'm saying not to think for yourself, that isn't the case. It's about applying my decision-making effectively, asking myself "how can I make better decisions faster?" Here's what I do.
+If it sounds like I'm saying not to think for yourself, that isn't the case. This is about applying your decision-making effectively, asking yourself "how can I make better decisions faster?" Here's what I do.
 
 Making a big decision? Agents can go gather data, analyze it, and cross-reference at a tremendous pace. Use agents to get you the context you need to make better decisions.
 
@@ -91,9 +91,9 @@ Other times, an agent will need me to verify something looks or feels right on d
 
 In the past, I profiled applications myself with Xcode Instruments. I'm good at it. Agents can do it about as good as me, but way faster. They can interpret traces with shocking canniness. The time I would have spent setting up the perfect staging user with the perfect test data so that I could compile the app with the correct build settings onto a test device _and then_ analyze the traces... it was tedious. That time is freed up now.
 
-## Wrap up
+## Wrap Up
 
-Agentic software development is a totally new paradigm. It makes sense that it would take time to adjust. I am still adjusting too. No one really knows where all this is going, but I wanted to share what I had learned to hopefully help others who find their careers similarly tumultuous.
+Agentic software development is a totally new paradigm. It makes sense that it would take time to adjust. I'm still adjusting too. No one really knows where all this is going but I want to share what I've learned, to hopefully help others whose careers feel similarly tumultuous.
 
 If you've been building software for a long time, you are in some ways burdened by that experience. You "know how things are done" and _that_ experience may lead you to foreclose possibilities of how things _could_ be done instead.
 
@@ -104,6 +104,6 @@ In my opinion, it comes down to this distinction:
 - **Your knowledge of constraints is a burden.** Agents have opened up software in a huge way, and things that used to be far too time-consuming for practicality are becoming best practices.
 - **Your knowledge of capabilities is a strength.** Knowing what systems _can_ do makes you able to direct agents to create better products, faster, to a higher degree of quality.
 
-Software has become disposable. The cost to generate code has approached zero in a way that [makes a lot of developers sad](/blog/ai-coding-tools/). Fair enough. But that same disposability unlocks _a lot_ of new possibilities. If code were disposable, what could you do with it? How far could you push the bounds of creating great products? How could your customers benefit?
+Software has become disposable. The cost to generate code has approached zero in a way that [makes a lot of developers sad](/blog/ai-coding-tools/). Fair enough. But that same disposability unlocks _a lot_ of new possibilities. Computers can use themselves now, at your direction. That's incredible! What are you going to do with that? How far can you push the bounds of creating great products? How could your customers benefit?
 
 If your job is to care about iOS apps then you should try using coding agents to assist you in putting that care into practice. This is how we keep applying craft to our jobs, even when we don't write the code.
