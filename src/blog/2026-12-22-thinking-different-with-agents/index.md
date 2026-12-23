@@ -19,11 +19,11 @@ If you want to learn how to use agentic coding tools then you need to start expe
 
 Our goal when experimenting is to try to achieve some outcome, like a bug fix or feature. That outcome is the thing that we want to make accomplishable by the agent. We experiment to find what is possible.
 
-You wouldn't expect a developer to be good at using a new tool right away, like a new language or framework. They'd need to use it a bit and experiment. They'd go slower and they'd be more curious than a tool they know well. They would get better and faster as they experiment and learn.
+You wouldn't expect a developer to be good at using a new tool right away, like a new language or framework. They'd need to use it a bit and experiment. They'd go slower and they'd be more curious than with a tool they know well. They would get better and faster as they experiment and learn.
 
 Xcode has integration with Claude Code and other agentic coding tools. It also has support for agents to use it over MCP. Additionally, most things Xcode can do can also be done by agents running command line tools. I have a pretty strong opinion about which one I like using and why, because I tried each. You should too.
 
-I was encouraged to be "unreasonable with agents" ()[good blog post](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)) in order to _actually_ find their limitations. This was a key shift for me because it turned every interaction that I had with an agent into a challenge. Could I think of something the agent could not do? I'd try anyway. I intentionally instructed agents to accomplish things that I expected were beyond it. I was shocked how often it actually worked.
+I was encouraged to be "unreasonable with agents" ([good blog post](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)) in order to _actually_ find their limitations. This was a key shift for me because it turned every interaction that I had with an agent into a challenge. Could I think of something the agent could not do? I'd try anyway. I intentionally instructed agents to accomplish things that I expected were beyond them. I was shocked how often it actually worked.
 
 ## Doing New Things
 
@@ -33,11 +33,11 @@ Fast forward to the fall. I'm at work. We have an app architecture. The code is 
 
 First, I used agents to sift through the session logs of _other_ agents which had worked on the codebase, to find which code edits were being made most often. Those are worth optimizing for. Then I used agents to examine how the Swift compiler plans _those types of compiles_. I benchmarked our current compile times and then had agents generate a 10x larger app, expanded horizontally and vertically into the shape I expected it to grow. Then I re-ran the benchmarks.
 
-I confirmed that compile times were going to become a problem, that we should do something now. But what? I needed to decide quickly because changing code organization later will get harder as the app grows: the longer we wait, the more time it will take. It's the double-whammy of more code needing to be migrated _and_ slower compiles during the migration effort.
+I confirmed that compile times were going to become a problem, that we should do something now. But what? I needed to decide quickly because changing code organization will get harder as the app grows: the longer we wait, the more time it will take. It's the double-whammy of more code needing to be migrated _and_ slower compiles during the migration effort.
 
 After brainstorming, I settled on two different possible approaches. I had agents run ahead with both, doing quick-and-dirty migrations of the current codebase in parallel worktrees. I benchmarked those compile times, re-generated 10x-larger codebases in each architecture, then re-benchmarked one last time. I had all the data I needed to leverage my experience to make the decision.
 
-If using agents like that sounded useful, here are some other things I've being doing.
+If using agents like that sounded useful, here are some other things I've been doing.
 
 ## Useful Techniques
 
@@ -51,11 +51,11 @@ If it sounds like I'm saying not to think for yourself, that isn't the case. It'
 
 Making a big decision? Agents can go gather data, analyze it, and cross-reference at a tremendous pace. Use agents to get you the context you need to make better decisions.
 
-Making a small decision? Get the agents to give options and a recommendation. Critique it like you would a coworker. The reality is that small decisions aren't going to be as worth your time anymore, like worrying about the layout of CPU registers in your compiled code.
+Making a small decision? Get the agents to give options and a recommendation. Critique it like you would a coworker's. The reality is that small decisions aren't going to be as worth your time anymore, like worrying about the layout of CPU registers in your compiled code.
 
 ### Q&A Queue
 
-It's tempting to have a lot of different agent sessions open in parallel, but you will exhaust yourself bouncing between them. Instead, I suggest having a single conversation that you communicate with. Its jobs are getting direction from you and driving actual work with subagents. Sometimes a subagent will need a question answered from you. By default, subagents push questions back up to the main conversation, which breaks my workflow.
+It's tempting to have a lot of different agent sessions open in parallel, but you will exhaust yourself bouncing between them. Instead, I suggest having a single conversation that you communicate with. Its jobs are getting direction from you and driving actual work with subagents. Sometimes a subagent will need a question answered by you. By default, subagents push questions back up to the main conversation, which breaks my workflow.
 
 So here's what I did: I built a questions inbox. A place for me to receive and answer questions asynchronously. My agents add metadata to the ticket they're working on and my local setup ([herdr](https://herdr.dev)) updates its UI to show me it has a question. The UI has a list of unanswered questions, the options the agent came up with and a recommendation. I can ask follow-up questions or give a different answer, which goes onto the ticket. Keeping a single source of truth, outside of context windows, is important. I'm happy to have the subagent wait for my answer because while it's been paused, others have kept working. I'm optimizing for my time and attention.
 
@@ -97,7 +97,7 @@ Agentic software development is a totally new paradigm. It makes sense that it w
 
 If you've been building software for a long time, you are in some ways burdened by that experience. You "know how things are done" and _that_ experience may lead you to foreclose possibilities of how things _could_ be done instead.
 
-However. You are also _empowered_ by your experience. You know what systems _can_ do, you know their capabilities, you know what is technically possible. You know the command line tools and you know the APIs. That that technical understanding matters. Any random vibe coder can notice a bug in their app and tell AI to fix it; an experienced developer can notice the same bug and tell an agent "this might be a problem with our collection view layout, make sure we're using a decoration view instead of applying the visual differences on a per-cell basis." One of those two people is going to get more consistent, higher-quality results.
+However. You are also _empowered_ by your experience. You know what systems _can_ do, you know their capabilities, you know what is technically possible. You know the command line tools and you know the APIs. That technical understanding matters. Any random vibe coder can notice a bug in their app and tell AI to fix it; an experienced developer can notice the same bug and tell an agent "this might be a problem with our collection view layout, make sure we're using a decoration view instead of applying the visual differences on a per-cell basis." One of those two people is going to get more consistent, higher-quality results.
 
 In my opinion, it comes down to this distinction:
 
@@ -106,4 +106,4 @@ In my opinion, it comes down to this distinction:
 
 Software has become disposable. The cost to generate code has approached zero in a way that [makes a lot of developers sad](/blog/ai-coding-tools/). Fair enough. But that same disposability unlocks _a lot_ of new possibilities. If code were disposable, what could you do with it? How far could you push the bounds of creating great products? How could your customers benefit?
 
-If your job is to care about iOS apps then you should try using coding agents to assist you putting that care into practice. This is how we keep applying craft to our jobs, even when we don't write the code.
+If your job is to care about iOS apps then you should try using coding agents to assist you in putting that care into practice. This is how we keep applying craft to our jobs, even when we don't write the code.
