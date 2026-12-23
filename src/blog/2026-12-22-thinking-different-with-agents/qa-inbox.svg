@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="325" viewBox="0 0 640 325" font-family="Futura, sans-serif">
+<rect x="20" y="60" width="120" height="60" rx="10" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="80" y="96" font-size="17" text-anchor="middle" fill="#000000">Me</text>
+<rect x="240" y="60" width="150" height="60" rx="10" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="315" y="96" font-size="17" text-anchor="middle" fill="#000000">Main Agent</text>
+<rect x="490" y="10" width="130" height="48" rx="10" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="555" y="40" font-size="17" text-anchor="middle" fill="#000000">Subagent</text>
+<rect x="490" y="66" width="130" height="48" rx="10" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="555" y="96" font-size="17" text-anchor="middle" fill="#000000">Subagent</text>
+<rect x="490" y="122" width="130" height="58" rx="10" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="555" y="147" font-size="17" text-anchor="middle" fill="#000000">Subagent</text>
+<text x="555" y="167" font-size="14" text-anchor="middle" fill="#000000">Waiting</text>
+<path d="M140 90 L228 90" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M236 90 L225.2 84.8 L225.2 95.2 Z" fill="#000000"/>
+<text x="186" y="80" font-size="15" text-anchor="middle" fill="#000000">Direction</text>
+<path d="M390 90 L478 90" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M486 90 L475.2 84.8 L475.2 95.2 Z" fill="#000000"/>
+<path d="M438 90 L438 34 L478 34" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M486 34 L475.2 28.8 L475.2 39.2 Z" fill="#000000"/>
+<path d="M438 90 L438 151 L478 151" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M486 151 L475.2 145.8 L475.2 156.2 Z" fill="#000000"/>
+<rect x="240" y="250" width="150" height="60" rx="10" fill="#398CCC" fill-opacity="0.15" stroke="#398CCC" stroke-width="2"/>
+<text x="315" y="286" font-size="17" text-anchor="middle" fill="#000000">Q&amp;A Inbox</text>
+<path d="M535 181 L535 270 L402 270" fill="none" stroke="#398CCC" stroke-width="2" stroke-linejoin="round"/>
+<path d="M394 270 L404.8 275.2 L404.8 264.8 Z" fill="#398CCC"/>
+<text x="463" y="261" font-size="15" text-anchor="middle" fill="#000000">Question</text>
+<path d="M391 290 L575 290 L575 192" fill="none" stroke="#398CCC" stroke-width="2" stroke-linejoin="round"/>
+<path d="M575 184 L569.8 194.8 L580.2 194.8 Z" fill="#398CCC"/>
+<path d="M239 270 L100 270 L100 132" fill="none" stroke="#398CCC" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100 124 L94.8 134.8 L105.2 134.8 Z" fill="#398CCC"/>
+<path d="M60 121 L60 290 L228 290" fill="none" stroke="#398CCC" stroke-width="2" stroke-linejoin="round"/>
+<path d="M236 290 L225.2 284.8 L225.2 295.2 Z" fill="#398CCC"/>
+<text x="148" y="309" font-size="15" text-anchor="middle" fill="#000000">Answer, when I’m ready</text>
+</svg>

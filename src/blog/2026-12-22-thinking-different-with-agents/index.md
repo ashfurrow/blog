@@ -27,7 +27,11 @@ I was encouraged to be "unreasonable with agents" ([good blog post](https://feli
 
 ## Doing New Things
 
-It's tempting to keep doing "the old task but with the new tool", and marvel at how fast we can do it. But these tools are _categorically_ different, so it makes sense that our day-to-day work using them would look categorically different too. Continuing to build software the way I already knew _but faster with agents_ just left me tired. Days were so intense. I realized I was working harder instead of smarter.
+It's tempting to keep doing "the old task but with the new tool", and marvel at how fast we can do it. But these tools are _categorically_ different, so it makes sense that our day-to-day work using them would look categorically different too. Continuing to build software the way I already knew _but faster with agents_ just left me tired. Days were so intense.
+
+{% pullquote %}
+I realized I was working harder instead of smarter.
+{% endpullquote %}
 
 Fast forward to the fall. I'm at work. We have an app architecture. The code is organized fairly simply, it's not particularly modularized. How much time do compiles take? Not much _yet_ but I want to get ahead of any problems. There is no perfect architecture, of course. When making decisions like this, you have to use whatever evidence you have and your best judgement to make the best decision you can. I have the experience of good judgement, but here's what I did to make an informed choice.
 
@@ -59,6 +63,8 @@ It's tempting to have a lot of different agent sessions open in parallel, but yo
 
 So here's what I did: I built a questions inbox. A place for me to receive and answer questions asynchronously. My agents add metadata to the ticket they're working on and my local setup ([herdr](https://herdr.dev)) updates its UI to show me it has a question. The UI has a list of unanswered questions, the options the agent came up with and a recommendation. I can ask follow-up questions or give a different answer, which goes onto the ticket. Keeping a single source of truth, outside of context windows, is important. I'm happy to have the subagent wait for my answer because while it's been paused, others have kept working. I'm optimizing for my time and attention.
 
+![A subagent's question goes to the questions inbox, where I answer it when I'm ready](./qa-inbox.svg)
+
 The Q&A inbox has really helped me work more asynchronously with agents. I can't recommend it enough.
 
 ### Parallel Simulators
@@ -67,13 +73,19 @@ iOS simulators have a lot of background processes running that your app _probabl
 
 What shall we do with the extra RAM? Run more simulators. Run a bunch! I have a "simulator pool" that agents will check out and return simulators to (by renaming them with `xcrun simctl`). Parallel subagents run simultaneous simulators at once to verify code correctness. They all run headlessly in Device Hub. At faster speeds, [verification becomes a bottleneck](https://claude.com/resources/articles/running-an-ai-native-engineering-org) and giving agents more simulators gives them more chances to verify their work.
 
+![Device Hub showing a pool of simulators, one of them claimed by an agent](./device-hub.png)
+
 You do need to stop agents from melting your computer. macOS will shut itself off in the event of a thermal emergency, which agents will cause if you don't stop them. I've experimented with "build slot" systems, like the simulator pool, to avoid too many parallel compile tasks across worktrees. What I've found works best is to adjust the number of parallel tasks based on the system load averages. That responds to system pressure, to delay some compile tasks in order to keep things moving faster overall.
 
 ### Mock at Different Levels
 
-Mocking data is not a new concept, and neither is mocking data at different levels of the stack. Sometimes you need fake JSON data to simulate HTTP requests, to verify UI changes on-screen. Other times, you can mock the API layer itself and run unit tests on the view model, [avoiding the comparatively-slow UI layer altogether](https://shopify.engineering/reflex). Yet other times, you need to hit an _actual_ staging server from an _actual_ device.
+Mocking data is not a new concept, and neither is mocking data at different levels of the stack. Sometimes you need fake JSON data to simulate HTTP requests, to verify UI changes on-screen. Other times, you can mock the API layer itself and run unit tests on the view model, [avoiding the comparatively-slow UI layer altogether](https://shopify.engineering/reflex). Yet other times, you need to hit an _actual_ staging server from an _actual_ device. And sometimes, the API doesn't exist yet, but you still want to polish your UI.
 
-These aren't new ideas and strategically using different levels of mocked fidelity is not new either. But many of these approaches are more practical than ever because agents can quickly generate any mock at any level _whenever needed_. Some mocks are worth checking in for re-use. Other mocks are worth throwing away because they're only valuable while building a feature or fixing a bug. Treat mocks as disposable and/or replaceable.
+![Which layers are real, mocked, or not used in view model unit tests, CLI Spec tests, UI checks, and actual devices](./mock-levels.svg)
+
+Many of these approaches are more practical than ever because agents can quickly generate any mock at any level of the stack _whenever needed_. Some mocks are worth checking in for re-use. Other mocks are worth throwing away because they're only valuable while building a feature or fixing a bug. Treat mocks as disposable and.
+
+This isn't new either. [The Testing Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) describes how to practically test software at different levels of abstraction and fidelity, to get economize full test coverage. But I'll admit I haven't always effectively used _all_ levels of the pyramid; unit tests are easy to write but only test small pieces, while integration tests are harder to write and slower/flakier to run. Now that agents write the tests, there's no reason to avoid software testing at every level that makes sense for your app.
 
 ### Give Your Agent an iPhone
 
