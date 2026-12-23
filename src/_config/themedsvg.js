@@ -8,8 +8,9 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import posthtml from "posthtml"
 
-// The ink the diagrams were exported with: near-black (the exporter's rounding varies), or plain black.
-const INK = /rgb\(9(?:\.\d+)?%, 8(?:\.\d+)?%, 5(?:\.\d+)?%\)|#000000/g
+// The ink the diagrams were exported with: near-black (the exporter's rounding varies), or plain black (minifiers shorten
+// it to #000).
+const INK = /rgb\(9(?:\.\d+)?%, 8(?:\.\d+)?%, 5(?:\.\d+)?%\)|#000(?:000)?(?![0-9a-f])/gi
 
 // The SVG's file name in an image's src: a plain path, or in the dev server the on-demand URL ("/.11ty/image/?src=...").
 const svgName = (src) => decodeURIComponent(src ?? "").match(/([^/]+\.svg)(?:[&?#]|$)/)?.[1]
@@ -18,14 +19,17 @@ const escapeAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;")
 
 /** The SVG with its ink as currentColor and its drawing wrapped in <g id="root">. */
 // A <use>d element inherits from the <use>, not from the <svg> it was drawn in, so any font-* set on the root <svg>
-// would be lost (the labels would fall back to the blog's body font). Carry them over to the group.
-const rootFont = (svg) => (svg.match(/<svg[^>]*>/)?.[0].match(/\sfont-[a-z-]+="[^"]*"/g) ?? []).join("")
+// would be lost (the labels would fall back to the blog's body font). Carry them over to the group, and the fill too. With
+// no fill set, shapes default to black, and minifiers drop a black fill for that reason, so default to the ink instead.
+const rootAttrs = (svg) => {
+  const attrs = svg.match(/<svg[^>]*>/)?.[0].match(/\s(?:font-[a-z-]+|fill)="[^"]*"/g) ?? []
+  return (attrs.some((attr) => attr.trim().startsWith("fill=")) ? attrs : [...attrs, ' fill="currentColor"']).join("")
+}
 
-const themed = (svg) =>
-  svg
-    .replace(INK, "currentColor")
-    .replace(/(<svg[^>]*>)/, `$1<g id="root"${rootFont(svg)}>`)
-    .replace(/<\/svg>\s*$/, "</g></svg>")
+const themed = (svg) => {
+  const inked = svg.replace(INK, "currentColor")
+  return inked.replace(/(<svg[^>]*>)/, `$1<g id="root"${rootAttrs(inked)}>`).replace(/<\/svg>\s*$/, "</g></svg>")
+}
 
 /**
  * @param {import("@11ty/eleventy").UserConfig} eleventyConfig
