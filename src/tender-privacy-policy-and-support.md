@@ -2,7 +2,7 @@
 title: Tender Todos & Habits Privacy Policy and Support
 ---
 
-_December 25, 2026_
+_December 29, 2026_
 
 **Tender collects nothing.** It has no accounts, analytics, advertising or tracking, and I can't see what you put into it.
 
@@ -14,10 +14,10 @@ _December 25, 2026_
 
 **Deleting your data.** Delete anything in Tender, or all of it in your iCloud storage settings. Tender also keeps recent backups on each device, and you can delete those too.
 
-**TestFlight and email.** If you test Tender through TestFlight, Apple shares crash reports, basic usage and any feedback you send with me. I use that, and any email you send me, only to improve Tender and to answer you. Ask and I'll delete it.
+**TestFlight and email.** If you test Tender through TestFlight, Apple shares crash reports, basic usage and any feedback you send with me. I don't use that email for anything else than TestFlight and communicating directly to you. Ask me and I'll delete it.
 
 **Questions about privacy?** Ash Furrow, [tender-support@ashfurrow.com](mailto:tender-support@ashfurrow.com)
 
 ## Support
 
-Need help with Tender, or found a bug? Email [tender-support@ashfurrow.com](mailto:tender-support@ashfurrow.com). It helps to say which device you're using, and what you did just before.
+Need help with Tender, or found a bug? Email [tender-support@ashfurrow.com](mailto:tender-support@ashfurrow.com).
